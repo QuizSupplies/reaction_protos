@@ -25,6 +25,7 @@ message ConfigSnapshot {
   uint32 contest_pause_seconds = 8;
   uint32 timer_expired_holdoff_ms = 9;
   uint32 pairing_timeout_ms = 10;
+  // Master level. Track percentages are applied before the device volume curve.
   uint32 buzzer_volume_percent = 11;
   ConfigColor power_led_color = 12;
   ConfigColor active_top_red_team = 13;
@@ -45,6 +46,10 @@ message ConfigSnapshot {
   uint32 ble_stale_bond_strikes = 28;
   optional bool bleed_mode_enabled = 29;
   uint32 quizzer_count = 30;
+  optional uint32 startup_volume_percent = 31;
+  optional uint32 quizzer_volume_percent = 32;
+  optional uint32 timer_volume_percent = 33;
+  optional uint32 contest_volume_percent = 34;
 }
 
 message ConfigPatch {
@@ -76,6 +81,10 @@ message ConfigPatch {
   optional uint32 ble_stale_bond_strikes = 38;
   optional bool bleed_mode_enabled = 39;
   optional uint32 quizzer_count = 40;
+  optional uint32 startup_volume_percent = 41;
+  optional uint32 quizzer_volume_percent = 42;
+  optional uint32 timer_volume_percent = 43;
+  optional uint32 contest_volume_percent = 44;
 }
 
 message StoredDeviceConfig {
@@ -109,6 +118,10 @@ message StoredDeviceConfig {
   optional uint32 ble_stale_bond_strikes = 28;
   optional bool bleed_mode_enabled = 29;
   optional uint32 quizzer_count = 30;
+  optional uint32 startup_volume_percent = 31;
+  optional uint32 quizzer_volume_percent = 32;
+  optional uint32 timer_volume_percent = 33;
+  optional uint32 contest_volume_percent = 34;
 }
 
 message ConfigMessage {
